@@ -2,7 +2,7 @@
 
 This is a non-directed dyad-year data set for militarized interstate
 disputes involving the United States. I created these to illustrate the
-[`sbtscs()`](http://svmiller.com/reference/sbtscs.md) function.
+[`sbtscs()`](https://svmiller.com/reference/sbtscs.md) function.
 
 ## Usage
 

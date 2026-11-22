@@ -18,12 +18,12 @@ prepare_refs(bib2df_refs, toformat = "plain")
 - toformat:
 
   what type of output you are ultimately going to want from
-  [`print_refs()`](http://svmiller.com/reference/print_refs.md) .
+  [`print_refs()`](https://svmiller.com/reference/print_refs.md) .
   Default is "plain".
 
 ## Value
 
-[`print_refs()`](http://svmiller.com/reference/print_refs.md) does some
+[`print_refs()`](https://svmiller.com/reference/print_refs.md) does some
 last-minute formatting to a data frame created by bib2df so that
 rendering in R Markdown is a little easier and less code-heavy.
 
@@ -38,7 +38,7 @@ message. This function may be expanded as I think of more use cases.
 
 ## See also
 
-[`print_refs()`](http://svmiller.com/reference/print_refs.md) for
+[`print_refs()`](https://svmiller.com/reference/print_refs.md) for
 formatting a `.bib` references to various outputs.
 
 ## Examples

@@ -2,7 +2,7 @@
 
 These are data on my publications, barring a few things like book
 reviews and some forthcoming pieces. I use these data to illustrate the
-[`print_refs()`](http://svmiller.com/reference/print_refs.md) function.
+[`print_refs()`](https://svmiller.com/reference/print_refs.md) function.
 You should cite my publications more.
 
 ## Usage

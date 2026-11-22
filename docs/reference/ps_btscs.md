@@ -4,7 +4,7 @@
 international conflict context) between observations of some event. This
 will allow the researcher to better model temporal dependence in binary
 time-series cross-section ("BTSCS") models. It is an improvement on
-[`sbtscs()`](http://svmiller.com/reference/sbtscs.md) (included in this
+[`sbtscs()`](https://svmiller.com/reference/sbtscs.md) (included in this
 package) by its ability to more flexibly work with data that have lots
 of `NAs` that bracket the observed event data. It is used in the
 `peacesciencer` package.
@@ -47,8 +47,8 @@ variable named `spell`.
 ## Details
 
 This function is derived from
-[`sbtscs()`](http://svmiller.com/reference/sbtscs.md). See documentation
-there for more information.
+[`sbtscs()`](https://svmiller.com/reference/sbtscs.md). See
+documentation there for more information.
 
 ## References
 

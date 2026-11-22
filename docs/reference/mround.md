@@ -30,8 +30,8 @@ two digits by default), and returns it to the user.
 ## Details
 
 This is a sister function of
-[`make_perclab()`](http://svmiller.com/reference/make_perclab.md) in the
-same package. This, however, won't add a percentage sign.
+[`make_perclab()`](https://svmiller.com/reference/make_perclab.md) in
+the same package. This, however, won't add a percentage sign.
 
 ## Examples
 

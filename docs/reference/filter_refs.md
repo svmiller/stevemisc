@@ -3,7 +3,7 @@
 `filter_refs()` is a convenience function I wrote for filtering a data
 frame of citations returning the entries as a valid `.bib` entry (as a
 character vector). I wrote this for more easily passing on citations to
-the [`print_refs()`](http://svmiller.com/reference/print_refs.md)
+the [`print_refs()`](https://svmiller.com/reference/print_refs.md)
 function also included in this package.
 
 ## Usage
@@ -36,7 +36,7 @@ filter_refs(bibdat, criteria, type = "bibtexkey")
 the bib2df package, and returns a character vector (amounting to a valid
 `.bib` entry) of citations the user wants. This can then be easily
 passed to the
-[`print_refs()`](http://svmiller.com/reference/print_refs.md) function
+[`print_refs()`](https://svmiller.com/reference/print_refs.md) function
 also included in this package.
 
 ## Details

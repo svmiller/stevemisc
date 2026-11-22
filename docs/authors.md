@@ -44,11 +44,11 @@ Source:
 [`DESCRIPTION`](https://github.com/svmiller/stevemisc/blob/HEAD/DESCRIPTION)
 
 Miller S (2026). *stevemisc: Steve's Miscellaneous Functions*. R package
-version 1.9.9.
+version 2.0.0.
 
     @Manual{,
       title = {stevemisc: Steve's Miscellaneous Functions},
       author = {Steve Miller},
       year = {2026},
-      note = {R package version 1.9.9},
+      note = {R package version 2.0.0},
     }

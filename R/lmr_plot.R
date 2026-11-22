@@ -69,7 +69,7 @@
 
 
 
-#' @rdname lmr.plot
+#' @rdname lmr_plot
 #' @export
 #'
 lmr_plot <- function(mod, smoother = "loess", se = FALSE, span = .75,
@@ -116,7 +116,7 @@ lmr_plot <- function(mod, smoother = "loess", se = FALSE, span = .75,
                                    family = if (robust) "symmetric" else "gaussian")) -> plot
 
   if(warning == TRUE) {
-    class(plot) <- c("lmr.plot", class(plot))
+    class(plot) <- c("lmr_plot", class(plot))
   }
 
 
@@ -124,14 +124,14 @@ lmr_plot <- function(mod, smoother = "loess", se = FALSE, span = .75,
 
 }
 
-#' Print method for class 'lmr.plot'
+#' Print method for class 'lmr_plot'
 #'
-#' @param x a ggplot object with this special 'lmr.plot' class
-#' @param ... Additional arguments (passed to the scatterplot in \code{lmr.plot()}, not used in the print function
+#' @param x a ggplot object with this special 'lmr_plot' class
+#' @param ... Additional arguments (passed to the scatterplot in \code{lmr_plot()}, not used in the print function
 #' @keywords internal
-#' @rdname lmr.plot
+#' @rdname lmr_plot
 #' @export
-print.lmr.plot <- function(x, ...) {
-  class(x) <- setdiff(class(x), "lmr.plot")
+print.lmr_plot <- function(x, ...) {
+  class(x) <- setdiff(class(x), "lmr_plot")
   suppressWarnings(print(x, ...))
 }

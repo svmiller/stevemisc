@@ -2,7 +2,7 @@
 % Please edit documentation in R/lmr_plot.R
 \name{lmr_plot}
 \alias{lmr_plot}
-\alias{print.lmr.plot}
+\alias{print.lmr_plot}
 \title{Fit a Residual Plot of Your Linear Model}
 \usage{
 lmr_plot(
@@ -17,7 +17,7 @@ lmr_plot(
   ...
 )
 
-\method{print}{lmr.plot}(x, ...)
+\method{print}{lmr_plot}(x, ...)
 }
 \arguments{
 \item{mod}{a fitted model, ideally a simple linear model}
@@ -47,9 +47,9 @@ call in the function. 1 = linear local fits. 2 = quadratic local fits.}
 \item{robust}{logical, defaults to \code{FALSE}. If \code{TRUE}, employs robust
 smoothing in which large residuals are downweighted while fitting.}
 
-\item{...}{Additional arguments (passed to the scatterplot in \code{lmr.plot()}, not used in the print function}
+\item{...}{Additional arguments (passed to the scatterplot in \code{lmr_plot()}, not used in the print function}
 
-\item{x}{a ggplot object with this special 'lmr.plot' class}
+\item{x}{a ggplot object with this special 'lmr_plot' class}
 }
 \value{
 \code{lmr_plot()} returns a faceted scatterplot as a
